@@ -1,0 +1,9 @@
+text,category,urgency
+My debit card was charged twice for the same grocery bill on Saturday.,Card,High
+Please tell me how to get a statement of the interest I paid on my home loan.,Loan,Low
+"I cannot download my e-statement from the website, the PDF link is broken.",Digital,Medium
+My card payment in the mobile app failed but the money was deducted.,Card,High
+The app logs me out every time I open the payments page.,Digital,Medium
+My EMI auto-debit failed even though my savings account had enough balance.,Loan,Medium
+A minimum balance fee was deducted from my savings account without any notice.,Account,High
+I want to order a new cheque book for my current account.,Account,Low
